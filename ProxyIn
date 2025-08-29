@@ -1,0 +1,10 @@
+
++rules:
+  - "DOMAIN-SUFFIX,bitget.fit,Smart Group"
+  - "DOMAIN-SUFFIX,binance.com,Smart Group"
+  - "DOMAIN-SUFFIX,macked.app,Smart Group"
+  - "DOMAIN-SUFFIX,ieee.org,Smart Group"
+  - "DOMAIN-SUFFIX,mirror-hk.koddos.net,Smart Group"
+  - "DOMAIN-SUFFIX,grok.com,Smart Group"
+  - "DOMAIN-SUFFIX,api.gpt.ge,Smart Group"
+  - "DOMAIN-SUFFIX,api.vveai.com,Smart Group"
