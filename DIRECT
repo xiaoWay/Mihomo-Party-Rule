@@ -7,5 +7,7 @@
   - "DOMAIN-SUFFIX,figma.com,DIRECT"
   - "DOMAIN-SUFFIX,cnki.net,DIRECT"
   - "DOMAIN-SUFFIX,bilibili.com,DIRECT"
+  - "DOMAIN-SUFFIX,bilivideo.com,DIRECT"
+  - "DOMAIN-SUFFIX,mail.ustc.edu.cn,DIRECT"
+  - "DOMAIN-SUFFIX,ustc.edu.cn,DIRECT"
   
-
